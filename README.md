@@ -1,6 +1,8 @@
 # mouse-bias
 Source data and code used in the paper "Single neurons in the medial prefrontal cortex encode social group influence and conformity" forthcoming in Nature Neuroscience.
 
+doi: 10.1038/s41593-026-02548-x
+
 Folder **data** contains the source data. 
 
 Folder **GigE_Record** contains a function to capture video and a single digital input for alignment with neurophysiological data and for parsing trials.
